@@ -1,7 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="5d39a404-cc61-4639-8f9c-fe149a7843d0" name="Changes" comment="" />
+    <list default="true" id="5d39a404-cc61-4639-8f9c-fe149a7843d0" name="Changes" comment="Kickoff the project">
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -10,10 +17,84 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 4,
-  "fromUser": false
-}]]></component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;8xzips&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/8xzips/Sugar_Gan_AI.git&quot;,
+    &quot;accountId&quot;: &quot;183958e1-4fce-4d37-ba43-5d564f56da2c&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000359358736" />
+      <entry key="MS500" value="1.0324677682179644" />
+      <entry key="S2" value="1.5819269906418725" />
+      <entry key="S5" value="2.927614647355034" />
+      <entry key="S10" value="4.5925930716763705" />
+      <entry key="S30" value="6.994120868724727" />
+      <entry key="S60" value="7.905456652882384" />
+      <entry key="M2" value="8.427389914294372" />
+      <entry key="M5" value="8.777297693709201" />
+      <entry key="M10" value="9.333133146861899" />
+      <entry key="M15" value="10.404567220028236" />
+      <entry key="M30" value="13.832980391844039" />
+      <entry key="H1" value="17.80984117480716" />
+      <entry key="H2" value="20.876004251363586" />
+      <entry key="H4" value="22.785430849395272" />
+      <entry key="D1" value="24.60773058702322" />
+      <entry key="W1" value="24.943366156689358" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="7.969476133241207E-220" />
+      <entry key="S10" value="3.898126998156213E-110" />
+      <entry key="S30" value="5.352541110988836E-37" />
+      <entry key="S60" value="1.0339281030201578E-18" />
+      <entry key="M2" value="1.4377517612369492E-9" />
+      <entry key="M5" value="4.402235306705282E-4" />
+      <entry key="M10" value="0.029672119716296595" />
+      <entry key="M15" value="0.12075590269440574" />
+      <entry key="M30" value="0.49143812252907765" />
+      <entry key="H1" value="0.9914009589333603" />
+      <entry key="H2" value="1.4081199254185173" />
+      <entry key="H4" value="1.678165600328597" />
+      <entry key="D1" value="1.9423647954917163" />
+      <entry key="W1" value="1.991662858748673" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.913831483068732" />
+      <entry key="MS500" value="1.0140273599142438" />
+      <entry key="S2" value="1.574693824077848" />
+      <entry key="S5" value="2.921861157140434" />
+      <entry key="S10" value="4.587761849624788" />
+      <entry key="S30" value="6.991505764561323" />
+      <entry key="S60" value="7.9039521352855955" />
+      <entry key="M2" value="8.426580665770807" />
+      <entry key="M5" value="8.777390688674286" />
+      <entry key="M10" value="9.362343500926592" />
+      <entry key="M15" value="10.524422975755007" />
+      <entry key="M30" value="14.322765195039981" />
+      <entry key="H1" value="18.799604362167397" />
+      <entry key="H2" value="22.282967282269563" />
+      <entry key="H4" value="24.462908482917936" />
+      <entry key="D1" value="26.549962863121106" />
+      <entry key="W1" value="26.935009608056543" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3HLCrmNOu1EwhSMhdlvhu9bG3PH" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -21,11 +102,24 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master"
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "to.speed.mode.migration.done": "true"
   }
 }]]></component>
   <component name="SharedIndexes">
@@ -42,10 +136,35 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1785638162741</updated>
+      <workItem from="1785653885776" duration="3436000" />
     </task>
+    <task id="LOCAL-00001" summary="Kickoff the project">
+      <option name="closed" value="true" />
+      <created>1785638285571</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1785638285571</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Kickoff the project" />
+    <option name="LAST_COMMIT_MESSAGE" value="Kickoff the project" />
   </component>
 </project>
